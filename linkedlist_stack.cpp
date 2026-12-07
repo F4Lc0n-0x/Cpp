@@ -113,6 +113,7 @@ int main()
     int new_value;
     Stack s;
     int answer;
+    cout << "---------- Welcome To my linked list Stack Project ----------\n";
     if(s.isempty())
     {
         cout<< "The Stack is empty!\n";
@@ -185,4 +186,5 @@ int main()
         }
     }while(answer != -1);
     cout << "The Stack has " << s.count() << " items\n";
+    cout << "---------- Thanks for using my project ----------\n";
 }
